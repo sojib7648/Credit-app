@@ -1,0 +1,7 @@
+{
+  "name": "Copy of KFV CREDIT IN",
+  "description": "A comprehensive digital credit wallet platform for managing deposits, withdrawals, and transaction tracking with a robust admin approval workflow.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
